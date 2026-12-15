@@ -1,4 +1,4 @@
-baseURL: "https://solomonltt-byte.github.io"
+baseURL: "https://github.io"
 languageCode: zh-cn
 title: 所罗门的随笔空间
 theme: PaperMod
@@ -13,12 +13,18 @@ minify:
   disableXML: true
   minifyOutput: true
 
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
 params:
   env: production
   title: 所罗门的随笔空间
   description: "记录生活日常、阅读思考与点滴感悟"
   author: Solomon
-  defaultTheme: auto # 自动跟随系统切换日间/夜间模式
+  defaultTheme: auto
   ShowReadingTime: true
   ShowShareButtons: false
   ShowPostNavLinks: true
@@ -27,19 +33,16 @@ params:
   ShowWordCount: true
   ShowRssButtonInSectionTermList: true
 
-  # 首页欢迎卡片设置
   homeInfoParams:
     Title: "你好，欢迎来到我的个人花园 👋"
     Content: "这里是记录生活随笔、日常观察与阅读笔记的安静角落。"
 
-  # 社交图标（不需要的可以直接删掉对应两行）
   socialIcons:
     - name: github
       url: "https://github.com"
     - name: rss
       url: "/index.xml"
 
-# 顶部导航栏菜单
 menu:
   main:
     - identifier: archives
