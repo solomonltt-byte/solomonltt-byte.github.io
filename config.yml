@@ -1,7 +1,7 @@
-baseURL: "https://github.io"
+baseURL: "https://solomonltt-byte.github.io"
 languageCode: zh-cn
 title: 所罗门的随笔空间
-theme: PaperMod
+theme: papermod
 
 paginate: 10
 enableRobotsTXT: true
@@ -39,7 +39,7 @@ params:
 
   socialIcons:
     - name: github
-      url: "https://github.com"
+      url: "https://solomonltt-byte.github.io"
     - name: rss
       url: "/index.xml"
 
