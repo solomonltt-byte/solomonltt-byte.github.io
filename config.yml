@@ -1,7 +1,7 @@
 baseURL: "https://solomonltt-byte.github.io"
 languageCode: zh-cn
 title: 所罗门的随笔空间
-theme: papermod
+theme: hugo-PaperMod
 
 paginate: 10
 enableRobotsTXT: true
